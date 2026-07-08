@@ -60,7 +60,7 @@
    d) Outra embarcação a motor de mesmo porte, em rumo paralelo
 
 9. Em condições de visibilidade restrita (neblina), ao ouvir o sinal sonoro de neblina de
-   outra embarcação aparentemente à vante do através, sem poder determinar que não há risco
+   outra embarcação aparentemente à vante do través, sem poder determinar que não há risco
    de abalroamento, o que a Regra 19 determina?
    a) Aumentar a velocidade para sair da área rapidamente
    b) Manter rumo e velocidade normalmente
@@ -139,7 +139,7 @@
    Regras 13–15).
 9. **c)** Regra 19(e): reduzir a velocidade ao mínimo que permita manter o rumo, e parar
    totalmente se necessário, até que o perigo de abalroamento passe.
-10. **c)** Regra 21(a): 225°, da proa até 22,5° a ré do através em cada bordo.
+10. **c)** Regra 21(a): 225°, da proa até 22,5° a ré do través em cada bordo.
 11. **a)** Regra 21(b): a combinação só é permitida em embarcações com menos de 20 metros de
     comprimento.
 12. **d)** Regra 22(c): embarcações com menos de 12 metros — luz de mastro visível a 2 milhas.

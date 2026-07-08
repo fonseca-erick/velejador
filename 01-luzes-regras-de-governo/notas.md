@@ -60,9 +60,9 @@ Marinha do Brasil / Diretoria de Portos e Costas. Regras citadas entre parêntes
   - Regra mental simples: quem tem *menos* capacidade de manobrar tem preferência.
 - **Visibilidade restrita (Regra 19):** navegar em velocidade segura com máquinas prontas
   para manobra imediata. Evitar guinar para bombordo em direção a uma embarcação à vante do
-  través (exceto em ultrapassagem) e evitar guinar em direção a uma embarcação no através ou a
-  ré do através. Se ouvir sinal de neblina de outra embarcação à vante do através, ou não puder
-  evitar aproximação excessiva com uma embarcação à vante do através, reduzir a velocidade ao
+  través (exceto em ultrapassagem) e evitar guinar em direção a uma embarcação no través ou a
+  ré do través. Se ouvir sinal de neblina de outra embarcação à vante do través, ou não puder
+  evitar aproximação excessiva com uma embarcação à vante do través, reduzir a velocidade ao
   mínimo necessário para manter o rumo (e parar totalmente, se necessário).
 
 ## Luzes de navegação
@@ -71,8 +71,8 @@ Marinha do Brasil / Diretoria de Portos e Costas. Regras citadas entre parêntes
 
 | Luz | Cor | Setor horizontal | Posição |
 |---|---|---|---|
-| Luz de mastro | Branca contínua | 225° (da proa até 22,5° a ré do através, cada bordo) | Sobre o eixo longitudinal |
-| Luzes de bordo | Verde (boreste) / Encarnada (bombordo) | 112,5° cada (da proa até 22,5° a ré do através) | Uma de cada bordo (podem ser combinadas numa só lanterna se a embarcação tiver menos de 20 m) |
+| Luz de mastro | Branca contínua | 225° (da proa até 22,5° a ré do través, cada bordo) | Sobre o eixo longitudinal |
+| Luzes de bordo | Verde (boreste) / Encarnada (bombordo) | 112,5° cada (da proa até 22,5° a ré do través) | Uma de cada bordo (podem ser combinadas numa só lanterna se a embarcação tiver menos de 20 m) |
 | Luz de alcançado (popa) | Branca contínua | 135° (67,5° para cada bordo a partir da popa) | O mais próximo possível da popa |
 | Luz de reboque | Amarela | Igual à luz de alcançado (135°) | Mesma posição da luz de alcançado |
 | Luz circular | Cor variável | 360° | Onde melhor for vista |

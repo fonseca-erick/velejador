@@ -90,13 +90,13 @@ Marinha do Brasil / Diretoria de Portos e Costas. Regras citadas entre parêntes
 
 - **Embarcação a motor em movimento (Regra 23):** luz de mastro a vante + luzes de bordo +
   luz de alcançado. Acima de 50 m, uma segunda luz de mastro a ré e mais alta. Embarcações
-  com menos de 12 m podem usar luz circular branca no lugar da(s) luz(es) de mastro, mantendo
-  as luzes de bordo; com menos de 7 m e velocidade máxima ≤ 7 nós, pode usar só luz circular
-  branca (luzes de bordo se possível).
+  com menos de 12 m podem usar luz circular branca no lugar da luz de mastro e da luz de
+  alcançado, mantendo as luzes de bordo; com menos de 7 m e velocidade máxima ≤ 7 nós, pode
+  usar só luz circular branca (luzes de bordo se possível).
 - **Embarcação a vela em movimento / a remo (Regra 25):** luzes de bordo + luz de alcançado
   — **sem** luz de mastro (é isso que distingue à noite uma embarcação a vela de uma a
-  motor). Em embarcações menores que 20 m, as luzes de bordo podem estar combinadas numa
-  lanterna única no topo do mastro. Opcionalmente, pode exibir duas luzes circulares no topo
+  motor). Em embarcações menores que 20 m, as luzes de bordo e a luz de alcançado podem estar
+  combinadas numa lanterna única (tricolor) no topo do mastro. Opcionalmente, pode exibir duas luzes circulares no topo
   do mastro (encarnada sobre verde) — mas nunca junto com a lanterna combinada. Embarcações a
   vela com menos de 7 m, ou a remo, se não exibirem as luzes normais, devem ter pronta uma
   lanterna (elétrica ou a óleo) de luz branca para mostrar a tempo de evitar colisão. Quando

@@ -18,7 +18,7 @@ Fonte: [NORMAM-03/DPC, Anexo 5-A](https://assets.marinha.mil.br/cpsp/sites/www.m
 ## Progresso por tema
 
 - [x] [01 - Luzes de navegação, luzes especiais e regras de governo](01-luzes-regras-de-governo/)
-- [ ] [02 - Balizamento marítimo (IALA região "B"), sinais de perigo e diversos](02-balizamento-maritimo/)
+- [x] [02 - Balizamento marítimo (IALA região "B"), sinais de perigo e diversos](02-balizamento-maritimo/)
 - [ ] [03 - Manobra de embarcação e nomenclatura](03-manobra-e-nomenclatura/)
 - [ ] [04 - Segurança, combate a incêndio e primeiros socorros](04-seguranca-incendio-primeiros-socorros/)
 - [ ] [05 - RLESTA e NORMAM-03/DPC](05-rlesta-normam03/)
